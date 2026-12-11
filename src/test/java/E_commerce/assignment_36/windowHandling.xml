@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Classes">
+    <parameter name="name" value="tab1"/>
+    <test name="Classes">
+        <classes>
+            <class name="DipakKumar.assignment_36.windowHandling"></class>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="iframe">
+    <test name="iframe automation test">
+        <classes>
+            <class name="DipakKumar.assignment_29.iFrame"></class>
+        </classes>
+    </test>
+
+</suite>

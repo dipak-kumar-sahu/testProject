@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ApiUserAutomation">
+    <test name="Api automation for  user registration">
+        <classes>
+            <class name="DipakKumar.assignment_31.apiAutoUser"></class>
+        </classes>
+    </test>
+</suite>
