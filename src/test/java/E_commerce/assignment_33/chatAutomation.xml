@@ -3,12 +3,12 @@
 <suite name="chatSection" parallel="tests">
     <test name="Sample">
         <classes>
-            <class name="DipakKumar.assignment_32.loadingPage"></class>
+            <class name="E_commerce.assignment_32.loadingPage"></class>
         </classes>
     </test>
     <test name="chat sectiom automation">
         <classes>
-            <class name="DipakKumar.assignment_33.chatAutomation">
+            <class name="E_commerce.assignment_33.chatAutomation">
 
             </class>
         </classes>

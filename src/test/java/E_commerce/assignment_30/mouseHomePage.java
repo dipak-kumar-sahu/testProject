@@ -1,4 +1,4 @@
-package DipakKumar.assignment_30;
+package E_commerce.assignment_30;
 
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;

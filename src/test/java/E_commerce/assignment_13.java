@@ -1,5 +1,5 @@
 // Find the number of vowels in your name.
-package DipakKumar;
+package E_commerce;
 
 public class assignment_13 {
     void vowel(String name){

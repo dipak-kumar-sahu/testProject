@@ -3,7 +3,7 @@
 <suite name="iframe">
     <test name="iframe automation test">
         <classes>
-            <class name="DipakKumar.assignment_29.iFrame"></class>
+            <class name="E_commerce.assignment_29.iFrame"></class>
         </classes>
     </test>
 

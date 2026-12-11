@@ -3,7 +3,7 @@
 <suite name="forgetPassword Suite">
     <test name="forget password test">
         <classes>
-            <class name="DipakKumar.assignment_27.forgetPwdTest"/>
+            <class name="E_commerce.assignment_27.forgetPwdTest"/>
 
 
         </classes>

@@ -1,5 +1,5 @@
 // Compare 2 Arrays for common elements & print them.
-package DipakKumar;
+package E_commerce;
 
 public class assignment_7 {
     public static void main(String[] args){

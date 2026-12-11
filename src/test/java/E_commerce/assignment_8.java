@@ -1,4 +1,4 @@
-package DipakKumar;
+package E_commerce;
 
 public class assignment_8 {
     public static void main(String[] args){

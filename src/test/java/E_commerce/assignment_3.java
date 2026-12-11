@@ -4,7 +4,7 @@
 //Otherwise, print the same number.
 //Ex: 2 -> Print 2., 6 -> Print 3.
 //15 -> Print "35". 105-> Print "357".
-package DipakKumar;
+package E_commerce;
 
 public class assignment_3 {
     public static void main(String[] args){

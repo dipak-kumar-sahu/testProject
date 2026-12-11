@@ -1,4 +1,4 @@
-package DipakKumar.assignment_29;
+package E_commerce.assignment_29;
 
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.PageFactory;

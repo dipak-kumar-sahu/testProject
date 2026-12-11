@@ -3,7 +3,7 @@
 <suite name="mouseActions">
     <test name="mouse actions automation">
         <classes>
-            <class name="DipakKumar.assignment_30.mouseActions">
+            <class name="E_commerce.assignment_30.mouseActions">
 
             </class>
         </classes>

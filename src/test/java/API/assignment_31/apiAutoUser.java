@@ -1,4 +1,4 @@
-package DipakKumar.assignment_31;
+package API.assignment_31;
 
 import io.restassured.RestAssured;
 import io.restassured.path.json.JsonPath;

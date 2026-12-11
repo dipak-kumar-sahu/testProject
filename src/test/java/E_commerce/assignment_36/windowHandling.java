@@ -1,4 +1,4 @@
-package DipakKumar.assignment_36;
+package E_commerce.assignment_36;
 
 import org.assertj.core.api.Assertions;
 import org.openqa.selenium.By;

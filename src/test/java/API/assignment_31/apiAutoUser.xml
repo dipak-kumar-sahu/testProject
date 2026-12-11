@@ -3,7 +3,7 @@
 <suite name="ApiUserAutomation">
     <test name="Api automation for  user registration">
         <classes>
-            <class name="DipakKumar.assignment_31.apiAutoUser"></class>
+            <class name="API.assignment_31.apiAutoUser"></class>
         </classes>
     </test>
 </suite>

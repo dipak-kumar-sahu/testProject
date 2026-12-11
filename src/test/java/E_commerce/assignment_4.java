@@ -1,6 +1,6 @@
 //Find the sum of all Integers divisible by
 //3,5 & 7 b/w 1 & 1000.
-package DipakKumar;
+package E_commerce;
 
 public class assignment_4 {
     public static void main(String[] args){

@@ -1,4 +1,4 @@
-package DipakKumar.assignment_27;
+package E_commerce.assignment_27;
 
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.PageFactory;
@@ -15,13 +15,13 @@ public class forgetPwdTest {
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
 
-        homePage hp= PageFactory.initElements(driver, homePage.class);
+        E_commerce.assignment_27.homePage hp= PageFactory.initElements(driver, homePage.class);
         hp.signIn.click();
 
-        loginPage lp=PageFactory.initElements(driver, loginPage.class);
+        E_commerce.assignment_27.loginPage lp=PageFactory.initElements(driver, loginPage.class);
         lp.password.click();
 
-        forgotPassword fp=PageFactory.initElements(driver, forgotPassword.class);
+        E_commerce.assignment_27.forgotPassword fp=PageFactory.initElements(driver, forgotPassword.class);
         fp.email.sendKeys("hello@email.com");
         fp.button.click();
     }

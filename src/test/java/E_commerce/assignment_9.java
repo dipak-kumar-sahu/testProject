@@ -1,5 +1,5 @@
 // Print the Fibonacci Series b/w 1 & 50. Get their Sum as well.
-package DipakKumar;
+package E_commerce;
 
 public class assignment_9 {
     static void main() {

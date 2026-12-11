@@ -1,4 +1,4 @@
-package DipakKumar.assignment_30;
+package E_commerce.assignment_30;
 
 import org.assertj.core.api.Assertions;
 import org.openqa.selenium.chrome.ChromeDriver;

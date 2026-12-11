@@ -1,6 +1,6 @@
-package DipakKumar.assignment_33;
+package E_commerce.assignment_33;
 
-import DipakKumar.assignment_33.chatVariables;
+import E_commerce.assignment_33.chatVariables;
 import org.assertj.core.api.Assertions;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;

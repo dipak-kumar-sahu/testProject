@@ -1,5 +1,5 @@
 //Verify voting eligibility for a person based on Gender (Male-18 & Female-21).
-package DipakKumar;
+package E_commerce;
 
 public class assignment_2 {
     public static void main(String[] args) {

@@ -3,7 +3,7 @@
 <suite name="charlie">
     <test name="charlie">
         <classes>
-            <class name="DipakKumar.assignment_34.charliePagination">
+            <class name="E_commerce.assignment_34.charliePagination">
 
             </class>
         </classes>

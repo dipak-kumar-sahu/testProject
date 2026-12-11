@@ -1,4 +1,4 @@
-package DipakKumar;
+package E_commerce;
 
 public class assignment_16 {
     public void reverseString(String str){

@@ -1,5 +1,5 @@
 // Print the elements of an array in reverse order.
-package DipakKumar;
+package E_commerce;
 
 public class assignment_5 {
     public static void main(String[] args){

@@ -1,4 +1,4 @@
-package DipakKumar;
+package E_commerce;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.chrome.ChromeDriver;

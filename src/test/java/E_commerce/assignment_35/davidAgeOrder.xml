@@ -4,7 +4,7 @@
     <parameter name="browser" value="chrome"/>
     <test name="Classes">
         <classes>
-            <class name="DipakKumar.assignment_35.davidAgeOrder"></class>
+            <class name="E_commerce.assignment_35.davidAgeOrder"></class>
         </classes>
     </test>
 </suite>

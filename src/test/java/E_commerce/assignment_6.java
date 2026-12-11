@@ -1,5 +1,5 @@
 //Print the element of an array but only on odd indexes.
-package DipakKumar;
+package E_commerce;
 
 public class assignment_6 {
     public static void main(String[] args){

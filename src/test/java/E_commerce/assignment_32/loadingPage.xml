@@ -3,7 +3,7 @@
 <suite name="loadingPage">
     <test name="Loading Page automation">
         <classes>
-            <class name="DipakKumar.assignment_32.loadingPage">
+            <class name="E_commerce.assignment_32.loadingPage">
 
             </class>
         </classes>

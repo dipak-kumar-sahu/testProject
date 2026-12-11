@@ -1,4 +1,4 @@
-package DipakKumar.assignment_35;
+package E_commerce.assignment_35;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.assertj.core.api.Assertions;

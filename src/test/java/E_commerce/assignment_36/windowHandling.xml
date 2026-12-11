@@ -4,7 +4,7 @@
     <parameter name="name" value="tab1"/>
     <test name="Classes">
         <classes>
-            <class name="DipakKumar.assignment_36.windowHandling"></class>
+            <class name="E_commerce.assignment_36.windowHandling"></class>
         </classes>
     </test>
 </suite>

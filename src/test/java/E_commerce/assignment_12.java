@@ -1,5 +1,5 @@
 //Find the sum of numbers in "H1DEr4B4D".
-package DipakKumar;
+package E_commerce;
 
 import java.util.ArrayList;
 
